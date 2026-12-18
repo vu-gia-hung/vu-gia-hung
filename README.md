@@ -121,6 +121,7 @@ I am passionate about building resilient, high-performance systems spanning from
       <img src="./assets/badges/c.svg" alt="C" />
       <img src="./assets/badges/c-2.svg" alt="C++" />
       <img src="./assets/badges/python.svg" alt="Python" />
+      <img src="./assets/badges/java.svg" alt="Java" />
     </td>
   </tr>
   <tr>
@@ -136,7 +137,7 @@ I am passionate about building resilient, high-performance systems spanning from
     <td>
       <img src="./assets/badges/git.svg" alt="Git" />
       <img src="./assets/badges/arduino.svg" alt="Arduino" />
-      <img src="./assets/badges/cad.svg" alt="CAD" />
+      <img src="./assets/badges/cad.svg" alt="SolidWorks (CAD)" />
       <img src="./assets/badges/matlab.svg" alt="MATLAB" />
       <img src="./assets/badges/simulink.svg" alt="Simulink" />
     </td>
@@ -147,15 +148,7 @@ I am passionate about building resilient, high-performance systems spanning from
       <img src="./assets/badges/generative-ai-llms.svg" alt="Generative AI & LLMs" />
       <img src="./assets/badges/rag.svg" alt="RAG" />
       <img src="./assets/badges/agentic-ai.svg" alt="Agentic AI" />
-      <img src="./assets/badges/prompt-engineering.svg" alt="Prompt Engineering" />
       <img src="./assets/badges/multimodal-ai.svg" alt="Multimodal AI" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>STEM</b></td>
-    <td>
-      <img src="./assets/badges/mathematics.svg" alt="Mathematics" />
-      <img src="./assets/badges/physics.svg" alt="Physics" />
     </td>
   </tr>
   <tr>
@@ -171,8 +164,6 @@ I am passionate about building resilient, high-performance systems spanning from
       <img src="./assets/badges/teamwork.svg" alt="Teamwork" />
       <img src="./assets/badges/communication.svg" alt="Communication" />
       <img src="./assets/badges/problem-solving.svg" alt="Problem-solving" />
-      <img src="./assets/badges/adaptability.svg" alt="Adaptability" />
-      <img src="./assets/badges/time-management.svg" alt="Time Management" />
     </td>
   </tr>
 </table>
